@@ -23,7 +23,7 @@ def run_bot():
         page.fill('input[name="password"]', os.environ['KICK_PASSWORD'])
         page.click('button[type="submit"]')
         page.wait_for_timeout(5000)
-        page.goto('https://kick.com/atro')
+        page.goto('https://kick.com/your-broski')
         print("البوت يشاهد بث أترو الآن...")
         while is_time_in_range(20, 3):
             time.sleep(300)
